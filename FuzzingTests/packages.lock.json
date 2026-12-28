@@ -4,9 +4,9 @@
     "net11.0": {
       "FsCheck": {
         "type": "Direct",
-        "requested": "[3.6.0, )",
-        "resolved": "3.6.0",
-        "contentHash": "XjZ5sWf/QKLqB9aMKG7FvrT/8Ak2fPo0ygRstindBWZWU8P3EcmvYJ5UkX0daIL4+bZeaiD9ThkftGlIx3ZewQ==",
+        "requested": "[3.6.1, )",
+        "resolved": "3.6.1",
+        "contentHash": "1L4MdyFQWxsnfIYHt6stPsKMPLqoi5jU89Ag025vo2Koq2Dp8m9GaGCt4dfFQ7hef0O7kaOcetBo3CTYSixMwg==",
         "dependencies": {
           "FSharp.Core": "5.0.2"
         }
