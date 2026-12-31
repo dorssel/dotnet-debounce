@@ -10,17 +10,17 @@
       },
       "Microsoft.FluentUI.AspNetCore.Components": {
         "type": "Direct",
-        "requested": "[5.1.0, )",
-        "resolved": "5.1.0",
-        "contentHash": "9d68Jk4PI4hf9+uhF/3IdeKNkLm9fJ+n4BsG4IuZ1p6cC5ZrSV69e19GbXtpBAOfxT36DV8/U/HWxDUj7rgcaQ=="
+        "requested": "[5.2.0, )",
+        "resolved": "5.2.0",
+        "contentHash": "MzSeclPpix4HgD7WlngthBkDjpW3JW7CV0RmQbOSyelfd6JpuU5ZUVy/09U3OXIDftD3CYlnJadKaqZZC/djhQ=="
       },
       "Microsoft.FluentUI.AspNetCore.Components.Icons": {
         "type": "Direct",
-        "requested": "[5.1.0, )",
-        "resolved": "5.1.0",
-        "contentHash": "qisq1Qj9oiuG2ubj/f4aBtLd+XuCHGYunhLnwLIRRXDf0NRjAiQsq7EL1UrvYSkdgWVfR3jBhbR9NvK/u9QgvQ==",
+        "requested": "[5.2.0, )",
+        "resolved": "5.2.0",
+        "contentHash": "cBmFPSDYNFAuHFtn7BMlvt0cexRwSwKK1iJwCTw+EOkW4GbzjOuc+wqp07ugF0kwkoVN1TN4dXC6BL9tE+YA1Q==",
         "dependencies": {
-          "Microsoft.FluentUI.AspNetCore.Components": "4.14.5"
+          "Microsoft.FluentUI.AspNetCore.Components": "4.14.6"
         }
       },
       "Nerdbank.GitVersioning": {
