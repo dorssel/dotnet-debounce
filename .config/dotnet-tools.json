@@ -8,6 +8,13 @@
         "docfx"
       ],
       "rollForward": false
+    },
+    "sign": {
+      "version": "0.9.1-beta.26629.1",
+      "commands": [
+        "sign"
+      ],
+      "rollForward": false
     }
   }
 }
