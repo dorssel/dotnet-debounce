@@ -34,10 +34,11 @@ jobs:
         id: find-run
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
           TARGET: ${{ inputs.target }}
         run: |
           $encodedTarget = [uri]::EscapeDataString($env:TARGET)
-          $sha = gh api "repos/{owner}/{repo}/commits/$encodedTarget" --jq '.sha'
+          $sha = gh api "repos/$env:GH_REPO/commits/$encodedTarget" --jq '.sha'
 
           if (-not $sha) {
             Write-Error "Could not resolve target '$env:TARGET' to a commit SHA"
@@ -106,8 +107,8 @@ jobs:
             --azure-key-vault-certificate "$env:AZURE_KEY_VAULT_CERTIFICATE" `
             --timestamp-url "$env:TIMESTAMP_URL" `
             --max-concurrency 1 `
-            --base-directory unsigned-artifacts `
-            --output signed-artifacts `
+            --base-directory "$env:GITHUB_WORKSPACE\unsigned-artifacts" `
+            --output "$env:GITHUB_WORKSPACE\signed-artifacts" `
             --recurse-containers `
             --file-digest sha256 `
             --timestamp-digest sha256 `
